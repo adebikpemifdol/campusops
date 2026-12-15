@@ -1,6 +1,6 @@
 # CampusOps — projet fil rouge DevOps
-Version du projet : 1.0.1
 
+version = "B"
 Application pédagogique volontairement simple destinée à pratiquer Git, les builds, les tests, les pipelines GitHub Actions, Docker, Docker Compose, le déploiement et la supervision.
 
 ## Pré-requis
